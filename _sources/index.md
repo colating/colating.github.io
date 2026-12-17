@@ -7,6 +7,9 @@ v0.0.1-2
 
 [公孙龙“白马非马”思想的本质与意义](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea-draft/white-horse-not-horse.html)
 
+---
+---
+
 重新启动 Cofang 100进制数学计数系统的创造。   
 之前早就想要开启这种数学计数系统创造项目，但由于当时的认识还模糊，定位在摇摆，所以就没有继续进行思考了。  
 Cofang计划：
