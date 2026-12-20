@@ -6,9 +6,9 @@ v0.0.1-3
 
 [从基础语言设计理论上支持盲人通用语言](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/Colating%E8%AF%AD%E4%BB%8E%E5%9F%BA%E7%A1%80%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8A%E6%94%AF%E6%8C%81%E7%9B%B2%E4%BA%BA%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80.html)
 
-[超越智慧极限语文概念理论：揭开李耳“道”与“恒道”概念的面纱](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea-draft/laozi-dao.html#id8)
+[超越智慧极限语文概念理论：揭开李耳“道”与“恒道”概念的面纱](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/%E8%80%81%E5%AD%90%E9%81%93.html)
 
-[公孙龙“白马非马”思想的本质与意义](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea-draft/white-horse-not-horse.html)
+[公孙龙“白马非马”思想的本质与意义](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/%E7%99%BD%E9%A9%AC%E9%9D%9E%E9%A9%AC.html)
 
 
 ---
