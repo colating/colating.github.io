@@ -1,11 +1,6 @@
 # Colating 人类通用语言文字系统
 
-v0.0.1-3
-
-```{code-block} 
-:caption: 示例代码
-print("语法高亮")
-```
+v0.0.1-3`
 
 新手稿  
 ---
@@ -97,8 +92,7 @@ Colating标准构词法，单词最短为 3个字母。虽然总量在 >2K (?)�
 - 通用语言本身是没有版权要求的，而思想作品是有版权要求的，注意它们之间的区别：拉丁语语言本身是没有版权，任何人的可以使用它；而采用拉丁语写了一部流行小说，这部小说是有版权要求的。
 - 其他，待完善。
 
-```{eval-rst}
-.. note::
+```{note}
 
 本项目在二十多年之前，甚至更早之前就萌芽了，历经之前版本的开发停滞，以及对未来 AI 社会所带来的人机概念创造时代的思考；在延滞的同时，也让 Colating语文创造智慧学思想更系统、更成熟了。
 
@@ -133,9 +127,9 @@ Colating标准构词法，单词最短为 3个字母。虽然总量在 >2K (?)�
 :maxdepth: 2
 :hidden:
 :caption: Colating 语法
-   
+
 /colating-language/grammar
-/colating-language/advanced-grammar  
+/colating-language/advanced-grammar
 ```
 
 ```{toctree}
@@ -162,7 +156,7 @@ Colating标准构词法，单词最短为 3个字母。虽然总量在 >2K (?)�
 :hidden:
 :caption: Cltg support
 
-support/index/index  
+/support/index
 ```
    
 ```{toctree}
