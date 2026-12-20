@@ -46,7 +46,7 @@ jobs:
           pip install sphinx sphinx-rtd-theme sphinx-autodoc-typehints sphinx-copybutton
           pip install myst-parser jieba sphinxcontrib-jquery
           pip install sphinx-wagtail-theme
-          pip install furo pydata_sphinx_theme sphinx-book-theme
+          pip install furo pydata_sphinx_theme sphinx-book-theme==1.2.0
 
       # 步骤 4: 生成 HTML 文档
       - name: Build HTML documentation
