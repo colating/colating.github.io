@@ -2,16 +2,19 @@
 
 v0.0.1-3
 
-**新手稿**  
+```{code-block} 
+:caption: 示例代码
+print("语法高亮")
+```
 
-[从基础语言设计理论上支持盲人通用语言](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/Colating%E8%AF%AD%E4%BB%8E%E5%9F%BA%E7%A1%80%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8A%E6%94%AF%E6%8C%81%E7%9B%B2%E4%BA%BA%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80.html)
+新手稿  
+---
+
+帮助盲人，其实是在帮助视力正常人自己。[从基础语言设计理论上支持盲人通用语言](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/Colating%E8%AF%AD%E4%BB%8E%E5%9F%BA%E7%A1%80%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1%E7%90%86%E8%AE%BA%E4%B8%8A%E6%94%AF%E6%8C%81%E7%9B%B2%E4%BA%BA%E9%80%9A%E7%94%A8%E8%AF%AD%E8%A8%80.html)
 
 [超越智慧极限语文概念理论：揭开李耳“道”与“恒道”概念的面纱](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/%E8%80%81%E5%AD%90%E9%81%93.html)
 
 [公孙龙“白马非马”思想的本质与意义](https://copyright-colango-theory.readthedocs.io/zh-cn/latest/idea/key-idea/%E7%99%BD%E9%A9%AC%E9%9D%9E%E9%A9%AC.html)
-
-
----
 
 重新启动 Cofang 100进制数学计数系统的创造。   
 之前早就想要开启这种数学计数系统创造项目，但由于当时的认识还模糊，定位在摇摆，所以就没有继续进行思考了。  
@@ -113,65 +116,79 @@ Colating标准构词法，单词最短为 3个字母。虽然总量在 >2K (?)�
 - 概念标记号失效的评价规则
 
 
-```{eval-rst}
+```{toctree}
+:glob:
+:maxdepth: 2
+:hidden:
+:caption: Colating 语言文字
 
-.. toctree::
-   :glob:
-   :maxdepth: 2
-   :caption: Colating 语言文字
+/colating-language/alphabet
+/colating-language/word-formation
+/colating-language/syntax
 
-   /colating-language/alphabet
-   /colating-language/word-formation
-   /colating-language/syntax
+```
+ 
+```{toctree}
+:glob:
+:maxdepth: 2
+:hidden:
+:caption: Colating 语法
    
-.. toctree::
-   :glob:
-   :maxdepth: 2
-   :caption: Colating 语法
-   
-   /colating-language/grammar
-   /colating-language/advanced-grammar
-   
-.. toctree::
-   :glob:
-   :maxdepth: 2
-   :caption: 生命周期
+/colating-language/grammar
+/colating-language/advanced-grammar  
+```
 
-   /colating-language/life-cycle
+```{toctree}
+:glob:
+:maxdepth: 2
+:hidden:
+:caption: 生命周期
+
+/colating-language/life-cycle
+
+```
    
-.. toctree::
-   :glob:
-   :maxdepth: 2
-   :caption: 语文难点分析 
+```{toctree}
+:glob:
+:maxdepth: 2
+:hidden:
+:caption: 语文难点分析 
 
-   /colating-language/advanced-language-analysis
+/colating-language/advanced-language-analysis
+```
    
-.. toctree::
-   :maxdepth: 2
-   :hidden:
-   :caption: Cltg support
+```{toctree}
+:maxdepth: 2
+:hidden:
+:caption: Cltg support
 
-   support/index/index
+support/index/index  
+```
    
-.. toctree::
-   :glob:
-   :maxdepth: 2
-   :caption: Others
+```{toctree}
+:glob:
+:maxdepth: 2
+:hidden:
+:caption: Others
 
-   /others/*
+/others/*
+```
    
-.. toctree::
-   :maxdepth: 2
-   :hidden:
-   :caption: Link
 
-   Colating web 1  <https://colating.github.io/>
-   Colating docs (copyleft) <https://colating.readthedocs.io/zh-cn/latest/>
-   COLANGO docs (*copyright) <https://copyright-colango-theory.readthedocs.io/zh-cn/latest/>
-   Cltg Feedback & Communication <https://github.com/colating/copyleft-colating-general-human-language>
-   CLGO Feedback & Communication <https://github.com/colating/copyright-colango-human-language-theory>
+```{toctree}
+:maxdepth: 2
+:hidden:
+:caption: Link
 
-   版权与许可 <LICENSE>
+Colating web 1  <https://colating.github.io/>
+Colating docs (copyleft) <https://colating.readthedocs.io/zh-cn/latest/>
+COLANGO docs (*copyright) <https://copyright-colango-theory.readthedocs.io/zh-cn/latest/>
+Cltg Feedback & Communication <https://github.com/colating/copyleft-colating-general-human-language>
+CLGO Feedback & Communication <https://github.com/colating/copyright-colango-human-language-theory>
+
+版权与许可 <LICENSE>
+```
+
 
 
 
