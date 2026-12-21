@@ -67,9 +67,9 @@ html_css_files = ['css/colango_custom.css']
 
 # -- Options for HTML output
 
-#html_theme = 'sphinx_rtd_theme'
+html_theme = 'sphinx_rtd_theme'
 #html_theme = "pydata_sphinx_theme"
-html_theme = "sphinx_book_theme"
+#html_theme = "sphinx_book_theme"
 ####
 # 在 conf.py 中添加或修改。关闭显示默认的“View page source ” 显示
 html_show_sourcelink = False
