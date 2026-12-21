@@ -1,6 +1,6 @@
 {
-    "LICENSE": 0.004,
-    "about": 0.017,
+    "LICENSE": 0.003,
+    "about": 0.014,
     "colating-language/advanced-grammar": 0.002,
     "colating-language/advanced-language-analysis": 0.003,
     "colating-language/alphabet": 0.002,
@@ -9,12 +9,12 @@
     "colating-language/syntax": 0.002,
     "colating-language/word-formation": 0.002,
     "github必须要_点nojekyllg": 0.002,
-    "index": 0.018,
+    "index": 0.015,
     "link/index": 0.002,
     "myst": 0.003,
     "others/index": 0.002,
     "others/xx": 0.002,
-    "sphinx-tools": 0.003,
+    "sphinx-tools": 0.002,
     "support": 0.002,
     "support/ime/index": 0.002,
     "support/index": 0.002
