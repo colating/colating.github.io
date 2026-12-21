@@ -67,6 +67,8 @@ html_css_files = ['css/colango_custom.css']
 
 # -- Options for HTML output
 
+## 默认 必须是 sphinx_rtd_theme。
+# sphinx_book_theme 由 github工作流在服务器端替换
 html_theme = 'sphinx_rtd_theme'
 #html_theme = "pydata_sphinx_theme"
 #html_theme = "sphinx_book_theme"

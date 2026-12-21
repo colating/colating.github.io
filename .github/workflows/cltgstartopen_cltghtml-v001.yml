@@ -1,4 +1,5 @@
 ###### sphinx build
+# sphinx-book-theme==1.2.0 ,目前高版本 NG
 
 name: Deploy sphinx build in colating.github.io
 
